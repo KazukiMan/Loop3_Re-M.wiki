@@ -16,7 +16,7 @@
 ### 核心mod
 
 <br/>
-**玩法类**
+** 玩法类 **
 
 #### 1 Mod: ElectroblobsWizardry
 文件名: ElectroblobsWizardry-4.2.7-MC1.12.2.jar
@@ -46,7 +46,7 @@
 开放版本: 20200301
 
 <br/>
-**生物类**
+** 生物类 **
 
 #### 4 Mod: iceandfire
 文件名: iceandfire-1.8.4.jar
@@ -104,7 +104,7 @@
 
 
 <br/>
-**角色类**
+** 角色类 **
 
 #### 10 Mod: EverlastingAbilities
 文件名: EverlastingAbilities-1.12.2-1.5.2.jar
@@ -135,7 +135,7 @@
 开放版本: 20200301
 
 <br/>
-**地图类**
+** 地图类 **
 #### 13 Mod: luckyblock
 文件名: luckyblock-1.12.2-7.6.0.zip
 
@@ -172,20 +172,18 @@
 
 开放版本: 20200301
 
-
-
-
-
-
-
-
-
 <br/>
-### 辅助mod
+**其他/游戏体验增强**
+#### 17 Mod: furniture
+文件名: furniture-6.3.1-1.12.2.jar
 
-选装mod的选择请联系腐竹，不过如果性能跟得上建议全装
+译名: 家具mod
 
-#### 17 Mod: CustomSkinLoader (辅助/必)
+介绍: 例行的mod，建筑党的快乐，就是这么简单，而枯燥
+
+开放版本: 20200301
+
+#### 18 Mod: CustomSkinLoader
 文件名: CustomSkinLoader_Forge-14.10a.jar
 
 译名: 皮肤布丁mod
@@ -194,7 +192,44 @@
 
 开放版本: 20200301
 
-#### 18 Mod: BetterFps (辅助/选)
+#### 19 Mod: journeymap
+文件名: journeymap-1.12.2-5.5.6.jar
+
+译名: 小地图插件
+
+介绍: 例行的mod，小地图mod
+
+开放版本: 20200301
+
+#### 20 Mod: journeymap
+文件名: journeymap-1.12.2-5.5.6.jar
+
+译名: 小地图插件
+
+介绍: 例行的mod，小地图mod
+
+开放版本: 20200301
+
+
+
+
+### 辅助mod
+
+以下mod为选装mod，推荐安装。如果因为性能不得不舍弃部分的话，请联系腐竹。
+
+
+
+#### 21 Mod: CocoaInput
+文件名: CocoaInput-[1.9-1.12.2]-3.1.5.jar 
+
+译名: 心爱输入
+
+介绍: 一个macOS下的输入修复
+
+开放版本: 20200301
+
+
+#### 22 Mod: BetterFps
 文件名: BetterFps-1.4.8.jar
 
 译名: 更好fps
@@ -203,7 +238,7 @@
 
 开放版本: 20200301
 
-#### 19 Mod: BetterFoliage (辅助/选)
+#### 23 Mod: BetterFoliage
 文件名: BetterFoliage-MC1.12-2.3.1.jar
 
 译名: 更好的树叶
@@ -213,7 +248,7 @@
 开放版本: 20200301
 
 
-#### 20 Mod:Here's What You're Looking At （辅助/选）
+#### 24 Mod:Here's What You're Looking At
 文件名: Hwyla-1.8.26-B41_1.12.2.jar
 
 译名: 你在看什么
@@ -222,7 +257,7 @@
 
 开放版本: 20200301
 
-#### 21 Mod: InventoryTweaks（辅助/选）
+#### 25 Mod: InventoryTweaks
 文件名: InventoryTweaks-1.63.jar 
 
 译名: R键整理
@@ -231,8 +266,17 @@
 
 开放版本: 20200301
 
-#### 22 Mod: JEI （辅助/选）
+#### 26 Mod: JEI 
 文件名: jei_1.12.2-4.15.0.283.jar
+
+译名: 物品合成
+
+介绍: 一个辅助物品合成和查看的mod
+
+开放版本: 20200301
+
+#### 27 Mod: NotEnoughItems
+文件名: NotEnoughItems-1.12.2-2.4.3.245-universal (1).jar
 
 译名: 物品合成
 
@@ -247,10 +291,11 @@
 
 
 
-<br/>
+
+
 ## 部分开放mod（更多世界类mod）
 
-#### 23 Mod: aether_ii
+#### 28 Mod: aether_ii
 文件名: aether_ii-1.12.2-0.2.6+build127-universal.jar
 
 译名: 天境2（以太2）
@@ -259,7 +304,7 @@
 
 开放版本: 未开放异世界
 
-#### 24 Mod: candyworld
+#### 29 Mod: candyworld
 文件名: candyworld-1.1.5.jar
 
 译名: 糖果世界
@@ -268,7 +313,7 @@
 
 开放版本: 未开放异世界
 
-#### 25 Mod: twilightforest
+#### 30 Mod: twilightforest
 文件名: twilightforest-1.12.2-3.10.1013-universal.jar
 
 译名: 暮色森林
@@ -277,7 +322,7 @@
 
 开放版本: 未开放异世界
 
-#### 26 Mod: Erebus
+#### 31 Mod: Erebus
 文件名: Erebus-1.0.31.jar
 
 译名: 混沌之地
@@ -286,7 +331,7 @@
 
 开放版本: 未开放异世界
 
-#### 27 Mod: Advent of Ascension
+#### 32 Mod: Advent of Ascension
 文件名: AoA3-3.2.4.jar
 
 译名: 虚无世界
