@@ -16,7 +16,7 @@
 ### 核心mod
 
 <br/>
-** 玩法类 **
+**玩法类**
 
 #### 1 Mod: ElectroblobsWizardry
 文件名: ElectroblobsWizardry-4.2.7-MC1.12.2.jar
@@ -46,7 +46,7 @@
 开放版本: 20200301
 
 <br/>
-** 生物类 **
+**生物类**
 
 #### 4 Mod: iceandfire
 文件名: iceandfire-1.8.4.jar
@@ -104,7 +104,7 @@
 
 
 <br/>
-** 角色类 **
+**角色类**
 
 #### 10 Mod: EverlastingAbilities
 文件名: EverlastingAbilities-1.12.2-1.5.2.jar
@@ -135,7 +135,7 @@
 开放版本: 20200301
 
 <br/>
-** 地图类 **
+**地图类**
 #### 13 Mod: luckyblock
 文件名: luckyblock-1.12.2-7.6.0.zip
 
@@ -180,7 +180,7 @@
 
 
 
-
+<br/>
 ### 辅助mod
 
 选装mod的选择请联系腐竹，不过如果性能跟得上建议全装
@@ -247,7 +247,7 @@
 
 
 
-
+<br/>
 ## 部分开放mod（更多世界类mod）
 
 #### 23 Mod: aether_ii
