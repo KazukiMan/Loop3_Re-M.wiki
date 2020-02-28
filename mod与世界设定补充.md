@@ -10,9 +10,15 @@
 
 预计下次更新时间：20200308
 
+
+
+
 ### 核心mod
 
-#### Mod: ElectroblobsWizardry
+<br/>
+** 玩法类 **
+
+#### 1 Mod: ElectroblobsWizardry
 文件名: ElectroblobsWizardry-4.2.7-MC1.12.2.jar
 
 译名: 巫术学
@@ -21,7 +27,7 @@
 
 开放版本: 20200301
 
-#### Mod: jeiintegration
+#### 2 Mod: jeiintegration
 文件名: jeiintegration_1.12.2-1.5.1.36.jar
 
 译名: 魔幻科技
@@ -30,16 +36,7 @@
 
 开放版本: 20200301
 
-#### Mod: EverlastingAbilities
-文件名: EverlastingAbilities-1.12.2-1.5.2.jar
-
-译名: 角色能力
-
-介绍: 可以为史蒂夫（设定回来了（x））带来更多的能力，包括急迫（挖矿不再是绝望了）
-
-开放版本: 20200301
-
-#### Mod:Baubles
+#### 3 Mod:Baubles
 文件名: Baubles-1.12-1.5.2.jar
 
 译名: 更多饰品
@@ -48,7 +45,28 @@
 
 开放版本: 20200301
 
-#### Mod: CustomMobSpawner
+<br/>
+** 生物类 **
+
+#### 4 Mod: iceandfire
+文件名: iceandfire-1.8.4.jar
+
+译名: 冰与火之歌
+
+介绍: 去征服你的龙，并训练他们吧，当然也不要忘了还有很多很多幻想生物哦
+
+开放版本: 20200301
+
+#### 5 Mod: 冰与火前置mod
+文件名: llibrary-1.7.19-1.12.2.jar
+
+译名: 冰与火前置mod
+
+介绍: /
+
+开放版本: 20200301 
+
+#### 6 Mod: CustomMobSpawner
 文件名: CustomMobSpawner-3.11.4.jar
 
 译名: 更多生物
@@ -57,7 +75,7 @@
 
 开放版本: 20200301
 
-#### Mod: DoggyTalents
+#### 7 Mod: DoggyTalents
 文件名: DoggyTalents-1.12.2-1.15.1.4-universal.jar
 
 译名: 小狗天才
@@ -66,7 +84,7 @@
 
 开放版本: 20200301
 
-#### Mod: DrZharks MoCreatures
+#### 8 Mod: DrZharks MoCreatures
 文件名: DrZharks MoCreatures Mod-12.0.5.jar
 
 译名: mo生物更多生物
@@ -75,8 +93,30 @@
 
 开放版本: 20200301
 
+#### 9 Mod: chococraft
+文件名: chococraft_1.12.2-0.9.8.0.jar
 
-#### Mod: leveluphp
+译名: 陆行鸟mod
+
+介绍: 幻想大地上的陆行鸟，可以飞行还能跑的很快
+
+开放版本: 20200301
+
+
+<br/>
+** 角色类 **
+
+#### 10 Mod: EverlastingAbilities
+文件名: EverlastingAbilities-1.12.2-1.5.2.jar
+
+译名: 角色能力
+
+介绍: 可以为史蒂夫（设定回来了（x））带来更多的能力，包括急迫（挖矿不再是绝望了）
+
+开放版本: 20200301
+
+
+#### 11 Mod: leveluphp
 文件名: leveluphp-1.12.2-1.4.0.jar
 
 译名: 等级hp
@@ -85,7 +125,7 @@
 
 开放版本: 20200301
 
-#### Mod: lronBackpacks
+#### 12 Mod: lronBackpacks
 文件名: lronBackpacks-1.12.2-3.0.8-12.jar
 
 译名: 背包
@@ -94,7 +134,9 @@
 
 开放版本: 20200301
 
-#### Mod: luckyblock
+<br/>
+** 地图类 **
+#### 13 Mod: luckyblock
 文件名: luckyblock-1.12.2-7.6.0.zip
 
 译名: 幸运方块
@@ -103,7 +145,7 @@
 
 开放版本: 20200301
 
-#### Mod: RoguelikeDungeons
+#### 14 Mod: RoguelikeDungeons
 文件名: RoguelikeDungeons-1.12.2-1.8.0.jar
 
 译名: 冒险地牢
@@ -112,7 +154,7 @@
 
 开放版本: 20200301
 
-#### Mod: Waystones
+#### 15 Mod: Waystones
 文件名: Waystones_1.12.2-4.1.0.jar
 
 译名: 传送石mod
@@ -121,7 +163,7 @@
 
 开放版本: 20200301
 
-#### Mod: Ruins
+#### 16 Mod: Ruins
 文件名: Ruins-1.12.2.jar
 
 译名: 遗迹
@@ -131,12 +173,19 @@
 开放版本: 20200301
 
 
-<br/><br/><br/>
+
+
+
+
+
+
+
+
 ### 辅助mod
 
 选装mod的选择请联系腐竹，不过如果性能跟得上建议全装
 
-#### Mod: CustomSkinLoader (辅助/必)
+#### 17 Mod: CustomSkinLoader (辅助/必)
 文件名: CustomSkinLoader_Forge-14.10a.jar
 
 译名: 皮肤布丁mod
@@ -145,7 +194,7 @@
 
 开放版本: 20200301
 
-#### Mod: BetterFps (辅助/选)
+#### 18 Mod: BetterFps (辅助/选)
 文件名: BetterFps-1.4.8.jar
 
 译名: 更好fps
@@ -154,7 +203,7 @@
 
 开放版本: 20200301
 
-#### Mod: BetterFoliage (辅助/选)
+#### 19 Mod: BetterFoliage (辅助/选)
 文件名: BetterFoliage-MC1.12-2.3.1.jar
 
 译名: 更好的树叶
@@ -164,7 +213,7 @@
 开放版本: 20200301
 
 
-#### Mod:Here's What You're Looking At （辅助/选）
+#### 20 Mod:Here's What You're Looking At （辅助/选）
 文件名: Hwyla-1.8.26-B41_1.12.2.jar
 
 译名: 你在看什么
@@ -173,7 +222,7 @@
 
 开放版本: 20200301
 
-#### Mod: InventoryTweaks（辅助/选）
+#### 21 Mod: InventoryTweaks（辅助/选）
 文件名: InventoryTweaks-1.63.jar 
 
 译名: R键整理
@@ -182,7 +231,7 @@
 
 开放版本: 20200301
 
-#### Mod: JEI （辅助/选）
+#### 22 Mod: JEI （辅助/选）
 文件名: jei_1.12.2-4.15.0.283.jar
 
 译名: 物品合成
@@ -192,33 +241,56 @@
 开放版本: 20200301
 
 
-<br/><br/><br/>
 
-## 部分开放mod
 
-#### Mod:Aether Legacy
-文件名: aether_legacy-1.12.2-v1.4.4.jar
 
-译名: 天境
+
+
+
+
+## 部分开放mod（更多世界类mod）
+
+#### 23 Mod: aether_ii
+文件名: aether_ii-1.12.2-0.2.6+build127-universal.jar
+
+译名: 天境2（以太2）
 
 介绍: 是一个异世界探索向的mod，天境有很多很奇妙的存在
 
-开放版本: 未开放
+开放版本: 未开放异世界
 
-#### Mod: candyworld
+#### 24 Mod: candyworld
 文件名: candyworld-1.1.5.jar
 
 译名: 糖果世界
 
 介绍: 字面意思的糖果世界，增加了新的世界和新的地形
 
-开放版本: 未开放
+开放版本: 未开放异世界
 
-#### Mod: twilightforest
+#### 25 Mod: twilightforest
 文件名: twilightforest-1.12.2-3.10.1013-universal.jar
 
 译名: 暮色森林
 
 介绍: 上古mod暮色森林，即将开放
 
-开放版本: 未开放
+开放版本: 未开放异世界
+
+#### 26 Mod: Erebus
+文件名: Erebus-1.0.31.jar
+
+译名: 混沌之地
+
+介绍: 在地底深处，有这样一个维度，那里处处爬满了节肢动物……
+
+开放版本: 未开放异世界
+
+#### 27 Mod: Advent of Ascension
+文件名: AoA3-3.2.4.jar
+
+译名: 虚无世界
+
+介绍: 25个世界……你们加油肝（穿越）
+
+开放版本: 未开放异世界
