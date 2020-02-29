@@ -33,7 +33,7 @@
 #### Blocked items
 >     erebus:portal_activator
 
-盖亚权杖已经被ban，以控制玩家无法前往虚无世界
+盖亚权杖已经被ban，以控制玩家无法前往混沌之地
 
 >     candymod:teleporter
 
